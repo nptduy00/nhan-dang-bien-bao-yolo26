@@ -1,0 +1,18 @@
+# Dữ liệu ảnh và file lớn, tải hoặc tạo lại theo README
+1.DuLieuGoc/1.raw/
+1.DuLieuGoc/2.filtered/
+1.DuLieuGoc/3.preview/
+2.DuLieuHuanLuyen/dataset_20_v*/
+2.DuLieuHuanLuyen/_cache/
+2.DuLieuHuanLuyen/bo_sung_hcmc/train/
+4.ToiUuSuyLuan/mo_hinh/
+*.zip
+*.mp4
+*.pt
+*.onnx
+
+# Python, Windows, Office
+__pycache__/
+*.pyc
+desktop.ini
+~$*

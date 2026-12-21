@@ -1,0 +1,110 @@
+﻿stt,id,lop_luc_bao,lop_k3,lop_k5,lop_nhieu_nhat,giay_dau,giay_cuoi,so_khung,conf_max,danh_gia,trung_voi_stt,ghi_chu
+1,7,W.207,W.207,W.207,W.207,0.7,1.2,12,0.4,dung,,W.207 bảng phụ 250m
+2,11,W.207,W.207,W.207,W.207,2.8,5.0,55,0.95,trung,1,
+3,12,W.207,W.207,,W.207,2.8,2.9,3,0.34,trung,1,
+4,15,W.224,,,W.224,3.0,3.0,1,0.48,trung,1,
+5,23,W.207,W.207,W.207,W.224,7.6,9.8,53,0.91,khong_phai,,"W.205c (đường giao nhau cùng cấp), ngoài 20 lớp; tam giác dưới biển 50 (Duy xác nhận 27/11)"
+6,32,P.124a,P.124a,P.124a,P.127,8.8,9.9,23,0.81,sai_lop,,"P.127 (biển 50), lúc báo là P.124a"
+7,35,W.207,,,W.207,9.1,9.1,1,0.44,khong_phai,,"cùng tấm với #5 (W.205c, ngoài 20 lớp)"
+8,40,W.224,,,W.224,10.0,10.0,1,0.36,khong_phai,,ảnh cắt không có biển
+9,43,W.207,W.207,W.207,W.207,11.5,15.0,83,0.9,dung,,
+10,45,W.207,,,W.207,13.0,13.0,1,0.41,trung,9,
+11,48,P.130,P.130,P.130,P.130,17.4,20.0,60,0.87,sai_lop,,"P.131a (một gạch chéo), lúc báo là P.130"
+12,50,P.131a,,,P.131a,19.1,19.2,2,0.51,trung,11,
+13,52,P.130,P.130,P.130,P.130,20.6,25.0,88,0.89,dung,,"P.130 mặt trước (nền xanh, viền đỏ, chữ X), thấy rõ 24,0–25,0 giây"
+14,64,W.201a,W.201a,,W.201a,22.4,22.5,4,0.47,khong_phai,,mái nhà
+15,71,P.124a,P.124a,P.124a,P.123a,28.4,30.0,40,0.92,sai_lop,,"P.123a (bảng phụ cấm rẽ trái), lúc báo là P.124a"
+16,78,P.124a,P.124a,,P.124a,30.5,30.6,3,0.73,khong_phai,,logo trên cổng chào
+17,79,P.124a,,,P.124a,30.9,31.0,2,0.43,khong_phai,,logo trên cổng chào
+18,91,R.303,,,R.303,31.7,31.7,1,0.71,khong_phai,,logo trên biển quảng cáo
+19,101,R.303,R.303,,R.303,34.4,34.8,4,0.85,khong_phai,,"vật tròn xanh trên trụ cổng chào, logo (Duy duyệt 27/11)"
+20,103,P.124a,P.124a,,P.124a,34.9,35.0,3,0.76,khong_phai,,logo trên trụ trạm thu phí
+21,106,P.123a,P.123a,P.123a,P.123a,35.3,36.6,32,0.59,sai_lop,,"P.103a (cấm ô tô, nhìn rõ ở #22), lúc báo là P.123a"
+22,109,P.103a,P.103a,P.103a,P.103a,37.0,37.5,13,0.94,trung,21,
+23,112,P.127,P.127,P.127,P.127,37.8,39.7,46,0.81,khong_phai,,"bảng nhiều biểu tượng cấm, ngoài 20 lớp"
+24,113,P.127,P.127,P.127,P.127,37.8,38.1,6,0.6,khong_phai,,"bảng nhiều biểu tượng cấm, ngoài 20 lớp"
+25,129,P.127,P.127,P.127,P.127,38.5,39.0,7,0.59,khong_phai,,"bảng nhiều biểu tượng cấm, ngoài 20 lớp"
+26,132,P.127,P.127,P.127,P.127,38.6,39.7,29,0.83,khong_phai,,"bảng nhiều biểu tượng cấm, ngoài 20 lớp"
+27,133,P.127,,,P.127,38.6,38.6,1,0.43,khong_phai,,"bảng nhiều biểu tượng cấm, ngoài 20 lớp"
+28,138,P.127,,,P.127,38.7,38.7,1,0.59,khong_phai,,"bảng nhiều biểu tượng cấm, ngoài 20 lớp"
+29,146,P.127,P.127,P.127,P.127,38.9,39.7,21,0.77,khong_phai,,"bảng nhiều biểu tượng cấm, ngoài 20 lớp"
+30,147,P.127,,,P.127,38.9,38.9,1,0.81,khong_phai,,"bảng nhiều biểu tượng cấm, ngoài 20 lớp"
+31,152,P.127,,,P.127,38.9,38.9,1,0.44,khong_phai,,"bảng nhiều biểu tượng cấm, ngoài 20 lớp"
+32,155,P.127,P.127,P.127,P.127,39.0,39.7,19,0.76,khong_phai,,"bảng nhiều biểu tượng cấm, ngoài 20 lớp"
+33,165,W.207,W.207,W.207,W.207,40.1,41.9,37,0.83,khong_phai,,đầu hồi nhà
+34,173,W.207,W.207,W.207,W.207,41.2,41.8,9,0.53,khong_phai,,đồ trang trí
+35,192,W.207,,,W.207,44.3,44.3,1,0.48,khong_phai,,đồ trang trí
+36,202,P.102,P.102,P.102,P.102,45.5,45.9,8,0.38,khong_phai,,băng rôn đỏ
+37,205,W.207,W.207,,W.207,45.9,46.0,3,0.47,dung,,tấm trên của cột hai biển (W.207)
+38,212,W.207,W.207,W.207,W.224,46.4,49.0,65,0.91,sai_lop,,"tấm dưới W.224 (người đi bộ), lúc báo là W.207"
+39,213,P.102,P.102,,P.102,46.4,46.5,3,0.49,khong_phai,,băng rôn đỏ
+40,235,W.207,W.207,W.207,W.207,47.2,49.0,44,0.88,trung,37,
+41,242,W.207,,,W.207,47.7,47.8,2,0.46,trung,38,
+42,250,W.207,,,W.207,48.8,48.8,1,0.46,trung,38,
+43,257,P.103a,,,P.103a,51.0,51.0,1,0.51,khong_phai,,"P.125 cấm vượt, ngoài 20 lớp"
+44,265,P.103a,P.103a,P.103a,P.103a,51.5,54.0,59,0.89,khong_phai,,"P.125 cấm vượt, ngoài 20 lớp"
+45,268,P.127,P.127,P.127,P.127,51.8,54.0,56,0.87,dung,,
+46,275,P.127,P.127,,P.127,53.4,53.5,3,0.54,khong_phai,,"P.125 cấm vượt, ngoài 20 lớp"
+47,282,R.415,R.415,R.415,R.415,56.1,57.9,44,0.75,khong_phai,,"bảng xanh chữ trắng có hình minh họa, không phải R.415 (Duy duyệt 27/11)"
+48,283,W.224,,,W.224,56.1,56.1,1,0.58,sai_lop,,"W.207 (hình giao nhau), lúc báo là W.224"
+49,285,W.224,,,W.224,56.3,56.3,2,0.65,trung,48,
+50,289,P.124a,P.124a,,P.124a,56.7,56.8,4,0.75,sai_lop,,"P.123b cấm rẽ phải (thấy rõ 57,1–57,6 giây), lúc báo là P.124a; chỉ 4 khung nên ứng dụng không cảnh báo"
+51,295,W.224,W.224,W.224,W.224,61.4,61.6,8,0.44,sai_lop,,"W.201b (Duy xác nhận 27/11), lúc báo là W.224"
+52,299,W.207,W.207,W.207,W.207,64.4,68.0,90,0.92,dung,,
+53,302,W.207,W.207,,W.207,65.5,65.6,3,0.34,trung,52,
+54,303,W.207,W.207,W.207,W.207,66.3,66.5,7,0.33,trung,52,khung thứ hai lệch xuống dưới trên cùng tấm W.207 với #52 (ảnh ChupManHinh\app_bytetrack_hai_khung_mot_bien.jpg); ảnh cắt rõ nhất lệch ra ngoài biển
+55,315,W.207,W.207,W.207,W.207,70.2,71.5,32,0.59,sai_lop,,"P.127 (biển 50), lúc báo là W.207"
+56,318,W.224,W.224,W.224,P.127,70.4,70.9,13,0.48,sai_lop,,"P.131a, tấm dưới biển 50 của #55 (Duy duyệt 27/11), lúc báo là W.224"
+57,330,P.131a,P.131a,P.131a,P.131a,72.9,74.0,28,0.88,trung,56,
+58,331,P.124a,P.124a,P.124a,P.124a,72.9,74.0,28,0.9,khong_phai,,"cấm xe máy, ngoài 20 lớp"
+59,338,P.127,P.127,P.127,P.127,73.3,74.0,18,0.89,trung,55,
+60,341,P.103a,P.103a,,P.103a,73.8,73.8,3,0.76,khong_phai,,"cấm xe máy, ngoài 20 lớp"
+61,342,W.207,W.207,W.207,W.207,74.1,79.0,123,0.91,dung,,W.207 bảng phụ 200m
+62,346,P.103a,,,P.103a,81.2,81.2,1,0.54,khong_phai,,băng rôn
+63,348,W.224,W.224,W.224,W.205a,82.3,84.0,44,0.89,khong_phai,,"tam giác dốc xuống 7% kèm bảng phụ 500m, ngoài 20 lớp (Duy duyệt 27/11)"
+64,365,P.130,,,P.130,84.1,84.1,2,0.54,khong_phai,,pano quảng cáo
+65,367,P.131a,P.131a,P.131a,P.131a,85.3,89.0,86,0.91,dung,,
+66,373,P.123a,P.123a,,P.123a,89.1,89.2,3,0.6,sai_lop,,"P.131a (tròn xanh), lúc báo là P.123a"
+67,380,P.102,P.102,P.102,P.102,90.1,91.0,23,0.57,sai_lop,,"P.127, biển 50 cùng tấm với #69 (Duy duyệt 27/11), lúc báo là P.102"
+68,381,R.302a,R.302a,R.302a,R.302a,90.2,91.0,17,0.45,trung,66,
+69,384,P.130,P.130,P.130,P.127,91.9,94.0,53,0.9,trung,67,
+70,385,P.131a,P.131a,P.131a,P.131a,92.8,94.0,30,0.9,trung,66,
+71,388,P.130,P.130,P.130,P.130,94.1,101.0,169,0.91,dung,,
+72,389,P.127,P.127,P.127,P.103a,94.8,98.3,82,0.94,khong_phai,,"cấm xe máy, ngoài 20 lớp"
+73,390,W.201b,W.201b,W.201b,W.201b,95.0,95.4,12,0.53,khong_phai,,cây
+74,403,R.302a,,,R.302a,102.9,103.0,2,0.47,khong_phai,,băng rôn trên cột đèn
+75,411,P.102,,,P.102,104.9,105.0,2,0.43,khong_phai,,băng rôn trên cột đèn
+76,413,P.102,P.102,P.102,P.102,105.3,106.0,19,0.91,dung,,
+77,419,P.127,P.127,P.127,P.127,105.8,106.0,5,0.42,khong_phai,,"cấm xe máy (thấy rõ 105,1–105,6 giây), ngoài 20 lớp"
+78,429,W.207,W.207,W.207,W.207,107.1,109.4,25,0.79,dung,,
+79,430,W.207,W.207,W.207,W.207,107.2,107.6,10,0.56,khong_phai,,cờ đỏ
+80,434,W.207,,,W.207,108.2,108.2,2,0.42,khong_phai,,cờ đỏ
+81,435,W.207,W.207,W.207,W.207,108.2,109.0,15,0.76,khong_phai,,cờ đỏ
+82,439,W.207,W.207,W.207,W.207,109.3,111.0,40,0.9,trung,78,
+83,451,W.207,,,W.207,118.9,118.9,1,0.49,khong_phai,,"W.203 đường hẹp, ngoài 20 lớp"
+84,454,W.207,W.207,W.207,W.207,119.1,120.6,40,0.9,khong_phai,,"W.203 đường hẹp, ngoài 20 lớp"
+85,465,W.207,W.207,W.207,W.207,121.1,122.4,33,0.85,khong_phai,,"W.202 nhiều chỗ ngoặt, ngoài 20 lớp"
+86,472,W.224,W.224,W.224,W.207,122.2,122.7,13,0.8,khong_phai,,"W.202 nhiều chỗ ngoặt, ngoài 20 lớp"
+87,483,P.127,P.127,P.127,P.127,132.9,133.3,10,0.47,dung,,
+88,485,P.127,P.127,P.127,P.127,133.4,136.0,66,0.9,trung,87,
+89,488,P.127,P.127,P.127,P.127,133.8,136.0,53,0.67,khong_phai,,"P.125 cấm vượt, ngoài 20 lớp"
+90,496,W.245a,W.245a,W.245a,W.245a,136.4,137.3,21,0.74,khong_phai,,biển hiệu quán
+91,498,W.224,W.224,,W.224,136.5,136.7,3,0.54,khong_phai,,mái che
+92,499,P.131a,P.131a,P.131a,P.131a,136.9,141.0,104,0.92,dung,,
+93,511,P.102,P.102,P.102,P.102,139.6,141.0,35,0.9,dung,,
+94,522,R.302a,P.131a,P.131a,P.131a,143.0,145.2,53,0.91,sai_lop,,"P.131a, lúc báo là R.302a"
+95,524,P.130,P.130,P.127,P.127,143.4,145.2,45,0.91,sai_lop,,"P.127 (biển 50), lúc báo là P.130"
+96,525,P.130,P.130,P.130,P.130,143.5,143.7,5,0.49,trung,95,
+97,535,W.207,W.207,W.207,W.207,149.8,150.3,11,0.51,khong_phai,,"tam giác dốc xuống nguy hiểm 7% + bảng phụ 1000m, ngoài 20 lớp"
+98,540,W.207,,,W.207,150.3,150.3,2,0.6,khong_phai,,đầu cọc tiêu màu trắng
+99,544,W.224,,,W.224,150.4,150.4,1,0.56,khong_phai,,đầu cọc tiêu màu trắng
+100,555,W.201a,W.201a,W.201a,W.201a,151.4,151.7,9,0.67,khong_phai,,"cùng tấm với #97, dốc xuống nguy hiểm, ngoài 20 lớp"
+101,562,W.207,W.207,W.207,W.207,153.5,153.7,5,0.33,khong_phai,,"biển cấm có hình ô tô và mũi tên quay đầu (nghi P.124b), ngoài 20 lớp"
+102,564,W.207,W.207,W.207,W.207,153.8,154.2,11,0.54,khong_phai,,"biển xanh người đi bộ, ngoài 20 lớp"
+103,566,W.207,W.207,,W.207,153.8,153.9,3,0.38,khong_phai,,"biển xanh người đi bộ, ngoài 20 lớp"
+104,576,W.207,,,W.207,155.0,155.0,1,0.36,khong_phai,,"cùng tấm với #101, ngoài 20 lớp"
+105,578,P.123b,P.123b,P.123b,P.123b,155.9,157.1,31,0.86,khong_phai,,"cùng tấm với #101 (thấy rõ 157,0 giây), ngoài 20 lớp"
+106,586,W.207,W.207,W.207,W.207,158.1,162.8,117,0.93,khong_phai,,"W.202 nhiều chỗ ngoặt, ngoài 20 lớp"
+107,591,P.127,P.127,P.127,P.127,158.4,158.8,10,0.66,khong_phai,,"W.202 nhiều chỗ ngoặt, ngoài 20 lớp"
+108,596,P.127,P.127,P.127,P.127,159.0,159.2,6,0.51,khong_phai,,"W.202 nhiều chỗ ngoặt, ngoài 20 lớp"
+109,611,W.205a,,,W.205a,162.4,162.4,1,0.52,khong_phai,,"W.202 nhiều chỗ ngoặt, ngoài 20 lớp"

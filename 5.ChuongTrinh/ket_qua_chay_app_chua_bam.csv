@@ -1,0 +1,9 @@
+﻿lan,mo_hinh,co_anh,thiet_bi,nguon,ket_thuc,so_khung_do,ai_ms_tb,ai_ms_p95,ai_fps,system_fps,python,ultralytics,openvino
+1,yolo26n_bosung,512,intel:gpu,output_xen_ke_dai_dien.mp4,het video,9760,28.64,31.81,34.9,28.8,3.14.5,8.4.196,2026.3.0-22451-8a17657b995-releases/2026/3
+2,yolo26n_bosung,512,intel:gpu,output_xen_ke_dai_dien.mp4,het video,9760,29.17,32.59,34.3,28.3,3.14.5,8.4.196,2026.3.0-22451-8a17657b995-releases/2026/3
+3,yolo26n_bosung,512,intel:gpu,output_xen_ke_dai_dien.mp4,het video,9760,28.96,32.21,34.5,28.6,3.14.5,8.4.196,2026.3.0-22451-8a17657b995-releases/2026/3
+4,yolo26s_bosung,512,intel:gpu,output_xen_ke_dai_dien.mp4,het video,9760,60.93,66.99,16.4,14.6,3.14.5,8.4.196,2026.3.0-22451-8a17657b995-releases/2026/3
+5,yolo26s_bosung,512,intel:gpu,output_xen_ke_dai_dien.mp4,het video,9760,60.71,66.32,16.5,14.6,3.14.5,8.4.196,2026.3.0-22451-8a17657b995-releases/2026/3
+6,yolo26n_bosung,512,intel:gpu,output_xen_ke_25fps.mp4,het video,4055,27.97,30.38,35.8,29.2,3.14.5,8.4.196,2026.3.0-22451-8a17657b995-releases/2026/3
+7,yolo26n_bosung,512,intel:gpu,output_xen_ke_25fps.mp4,het video,4055,28.58,31.1,35.0,28.8,3.14.5,8.4.196,2026.3.0-22451-8a17657b995-releases/2026/3
+8,yolo26n_bosung,512,intel:gpu,output_xen_ke_25fps.mp4,het video,4055,28.75,31.67,34.8,28.6,3.14.5,8.4.196,2026.3.0-22451-8a17657b995-releases/2026/3

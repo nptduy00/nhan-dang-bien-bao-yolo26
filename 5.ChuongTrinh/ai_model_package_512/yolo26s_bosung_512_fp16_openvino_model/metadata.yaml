@@ -1,0 +1,43 @@
+description: Ultralytics YOLO26s model trained on /kaggle/working/dataset_20_v4/data.yaml
+author: Ultralytics
+date: '2026-11-13T08:49:03.325266+07:00'
+version: 8.4.196
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 512
+- 512
+names:
+  0: P.102
+  1: P.103a
+  2: P.106a
+  3: P.123a
+  4: P.123b
+  5: P.124a
+  6: P.127
+  7: P.130
+  8: P.131a
+  9: R.301e
+  10: R.303
+  11: R.415
+  12: W.201a
+  13: W.205a
+  14: W.224
+  15: R.302a
+  16: W.245a
+  17: W.207
+  18: P.124c
+  19: W.201b
+args:
+  data: null
+  batch: 1
+  fraction: 1.0
+  quantize: 16
+  nms: null
+  dynamic: false
+channels: 3
+end2end: false

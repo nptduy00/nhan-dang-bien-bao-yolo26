@@ -1,0 +1,7 @@
+﻿mo_hinh,co_anh,kieu,thiet_bi,chay_tren,ten_phan_cung,tien_xu_ly_ms,suy_luan_ms,hau_xu_ly_ms,tong_ms,tong_p95_ms,fps,tai_cpu_pct,map50,map50_95
+yolo26m,640,onnx,intel:cpu,CPUExecutionProvider,AMD Ryzen 5 5500                               ,3.26,271.85,0.93,276.44,338.05,3.6,66.1,83.6,62.6
+yolo26m,640,fp16,intel:cpu,CPU,AMD Ryzen 5 5500                               ,2.8,182.11,0.88,186.13,216.36,5.4,64.0,83.7,62.6
+yolo26m,640,fp16,intel:gpu,GPU.0,Intel(R) Arc(TM) A380 Graphics (dGPU),2.28,13.31,0.75,16.65,17.56,60.1,22.0,83.6,62.5
+yolo26m,512,onnx,intel:cpu,CPUExecutionProvider,AMD Ryzen 5 5500                               ,2.43,167.24,0.88,171.07,182.62,5.8,68.5,80.0,58.9
+yolo26m,512,fp16,intel:cpu,CPU,AMD Ryzen 5 5500                               ,1.74,122.0,0.83,124.91,149.91,8.0,66.8,80.0,58.9
+yolo26m,512,fp16,intel:gpu,GPU.0,Intel(R) Arc(TM) A380 Graphics (dGPU),1.56,9.95,0.72,12.53,13.81,79.8,22.2,80.0,58.9

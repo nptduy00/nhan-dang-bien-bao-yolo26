@@ -1,0 +1,5 @@
+﻿mo_hinh,co_anh,kieu,thiet_bi,chay_tren,tien_xu_ly_ms,suy_luan_ms,hau_xu_ly_ms,tong_ms,tong_p95_ms,fps,tai_cpu_pct,map50,map50_95
+yolo26n_bosung,640,fp16,intel:gpu,GPU.0,3.95,31.87,1.42,37.73,40.01,26.5,51.8,78.9,57.8
+yolo26n_bosung,512,fp16,intel:gpu,GPU.0,2.71,22.64,1.36,27.22,29.59,36.7,53.3,74.0,54.2
+yolo26s_bosung,640,fp16,intel:gpu,GPU.0,4.5,80.5,1.43,86.99,91.17,11.5,54.1,82.5,62.4
+yolo26s_bosung,512,fp16,intel:gpu,GPU.0,2.51,52.79,1.41,57.27,60.21,17.5,52.1,79.8,59.8

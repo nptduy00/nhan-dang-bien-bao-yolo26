@@ -1,0 +1,15 @@
+# Ứng dụng (5.ChuongTrinh) và đo tốc độ (4.ToiUuSuyLuan)
+ultralytics==8.4.196
+openvino==2026.3.0
+onnxruntime
+nncf
+PyQt5
+opencv-python
+numpy
+psutil
+
+# Xử lý dữ liệu (1.DuLieuGoc, 2.DuLieuHuanLuyen) và vẽ hình (3.KetQuaHuanLuyen)
+Pillow
+imagehash
+PyYAML
+matplotlib
