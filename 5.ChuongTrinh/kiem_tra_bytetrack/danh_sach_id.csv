@@ -3,7 +3,7 @@
 2,11,W.207,W.207,W.207,W.207,2.8,5.0,55,0.95,trung,1,
 3,12,W.207,W.207,,W.207,2.8,2.9,3,0.34,trung,1,
 4,15,W.224,,,W.224,3.0,3.0,1,0.48,trung,1,
-5,23,W.207,W.207,W.207,W.224,7.6,9.8,53,0.91,khong_phai,,"W.205c (đường giao nhau cùng cấp), ngoài 20 lớp; tam giác dưới biển 50 (Duy xác nhận 27/11)"
+5,23,W.207,W.207,W.207,W.224,7.6,9.8,53,0.91,khong_phai,,"W.205c (đường giao nhau cùng cấp), ngoài 20 lớp; tam giác dưới biển 50"
 6,32,P.124a,P.124a,P.124a,P.127,8.8,9.9,23,0.81,sai_lop,,"P.127 (biển 50), lúc báo là P.124a"
 7,35,W.207,,,W.207,9.1,9.1,1,0.44,khong_phai,,"cùng tấm với #5 (W.205c, ngoài 20 lớp)"
 8,40,W.224,,,W.224,10.0,10.0,1,0.36,khong_phai,,ảnh cắt không có biển
@@ -17,7 +17,7 @@
 16,78,P.124a,P.124a,,P.124a,30.5,30.6,3,0.73,khong_phai,,logo trên cổng chào
 17,79,P.124a,,,P.124a,30.9,31.0,2,0.43,khong_phai,,logo trên cổng chào
 18,91,R.303,,,R.303,31.7,31.7,1,0.71,khong_phai,,logo trên biển quảng cáo
-19,101,R.303,R.303,,R.303,34.4,34.8,4,0.85,khong_phai,,"vật tròn xanh trên trụ cổng chào, logo (Duy duyệt 27/11)"
+19,101,R.303,R.303,,R.303,34.4,34.8,4,0.85,khong_phai,,"vật tròn xanh trên trụ cổng chào, logo"
 20,103,P.124a,P.124a,,P.124a,34.9,35.0,3,0.76,khong_phai,,logo trên trụ trạm thu phí
 21,106,P.123a,P.123a,P.123a,P.123a,35.3,36.6,32,0.59,sai_lop,,"P.103a (cấm ô tô, nhìn rõ ở #22), lúc báo là P.123a"
 22,109,P.103a,P.103a,P.103a,P.103a,37.0,37.5,13,0.94,trung,21,
@@ -45,27 +45,27 @@
 44,265,P.103a,P.103a,P.103a,P.103a,51.5,54.0,59,0.89,khong_phai,,"P.125 cấm vượt, ngoài 20 lớp"
 45,268,P.127,P.127,P.127,P.127,51.8,54.0,56,0.87,dung,,
 46,275,P.127,P.127,,P.127,53.4,53.5,3,0.54,khong_phai,,"P.125 cấm vượt, ngoài 20 lớp"
-47,282,R.415,R.415,R.415,R.415,56.1,57.9,44,0.75,khong_phai,,"bảng xanh chữ trắng có hình minh họa, không phải R.415 (Duy duyệt 27/11)"
+47,282,R.415,R.415,R.415,R.415,56.1,57.9,44,0.75,khong_phai,,"bảng xanh chữ trắng có hình minh họa, không phải R.415"
 48,283,W.224,,,W.224,56.1,56.1,1,0.58,sai_lop,,"W.207 (hình giao nhau), lúc báo là W.224"
 49,285,W.224,,,W.224,56.3,56.3,2,0.65,trung,48,
 50,289,P.124a,P.124a,,P.124a,56.7,56.8,4,0.75,sai_lop,,"P.123b cấm rẽ phải (thấy rõ 57,1–57,6 giây), lúc báo là P.124a; chỉ 4 khung nên ứng dụng không cảnh báo"
-51,295,W.224,W.224,W.224,W.224,61.4,61.6,8,0.44,sai_lop,,"W.201b (Duy xác nhận 27/11), lúc báo là W.224"
+51,295,W.224,W.224,W.224,W.224,61.4,61.6,8,0.44,sai_lop,,"W.201b, lúc báo là W.224"
 52,299,W.207,W.207,W.207,W.207,64.4,68.0,90,0.92,dung,,
 53,302,W.207,W.207,,W.207,65.5,65.6,3,0.34,trung,52,
 54,303,W.207,W.207,W.207,W.207,66.3,66.5,7,0.33,trung,52,khung thứ hai lệch xuống dưới trên cùng tấm W.207 với #52 (ảnh ChupManHinh\app_bytetrack_hai_khung_mot_bien.jpg); ảnh cắt rõ nhất lệch ra ngoài biển
 55,315,W.207,W.207,W.207,W.207,70.2,71.5,32,0.59,sai_lop,,"P.127 (biển 50), lúc báo là W.207"
-56,318,W.224,W.224,W.224,P.127,70.4,70.9,13,0.48,sai_lop,,"P.131a, tấm dưới biển 50 của #55 (Duy duyệt 27/11), lúc báo là W.224"
+56,318,W.224,W.224,W.224,P.127,70.4,70.9,13,0.48,sai_lop,,"P.131a, tấm dưới biển 50 của #55, lúc báo là W.224"
 57,330,P.131a,P.131a,P.131a,P.131a,72.9,74.0,28,0.88,trung,56,
 58,331,P.124a,P.124a,P.124a,P.124a,72.9,74.0,28,0.9,khong_phai,,"cấm xe máy, ngoài 20 lớp"
 59,338,P.127,P.127,P.127,P.127,73.3,74.0,18,0.89,trung,55,
 60,341,P.103a,P.103a,,P.103a,73.8,73.8,3,0.76,khong_phai,,"cấm xe máy, ngoài 20 lớp"
 61,342,W.207,W.207,W.207,W.207,74.1,79.0,123,0.91,dung,,W.207 bảng phụ 200m
 62,346,P.103a,,,P.103a,81.2,81.2,1,0.54,khong_phai,,băng rôn
-63,348,W.224,W.224,W.224,W.205a,82.3,84.0,44,0.89,khong_phai,,"tam giác dốc xuống 7% kèm bảng phụ 500m, ngoài 20 lớp (Duy duyệt 27/11)"
+63,348,W.224,W.224,W.224,W.205a,82.3,84.0,44,0.89,khong_phai,,"tam giác dốc xuống 7% kèm bảng phụ 500m, ngoài 20 lớp"
 64,365,P.130,,,P.130,84.1,84.1,2,0.54,khong_phai,,pano quảng cáo
 65,367,P.131a,P.131a,P.131a,P.131a,85.3,89.0,86,0.91,dung,,
 66,373,P.123a,P.123a,,P.123a,89.1,89.2,3,0.6,sai_lop,,"P.131a (tròn xanh), lúc báo là P.123a"
-67,380,P.102,P.102,P.102,P.102,90.1,91.0,23,0.57,sai_lop,,"P.127, biển 50 cùng tấm với #69 (Duy duyệt 27/11), lúc báo là P.102"
+67,380,P.102,P.102,P.102,P.102,90.1,91.0,23,0.57,sai_lop,,"P.127, biển 50 cùng tấm với #69, lúc báo là P.102"
 68,381,R.302a,R.302a,R.302a,R.302a,90.2,91.0,17,0.45,trung,66,
 69,384,P.130,P.130,P.130,P.127,91.9,94.0,53,0.9,trung,67,
 70,385,P.131a,P.131a,P.131a,P.131a,92.8,94.0,30,0.9,trung,66,
