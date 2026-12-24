@@ -1,8 +1,7 @@
-"""Bản ứng dụng chưa có bám đối tượng, chỉ để đo.
+"""Bản ứng dụng chưa có bám đối tượng, dùng để so tốc độ với bản có ByteTrack.
 
-Bản chạy chính thức của ứng dụng là app_bytetrack.py (chay_app_bytetrack_final.bat).
-Bản này đo tốc độ khi chưa có ByteTrack trên cùng clip thử, làm dòng "Chưa có bám" ở Bảng 5.9 của báo cáo.
-Mỗi lần chạy ghi một dòng vào ket_qua_chay_app_chua_bam.csv. Chạy bằng chay_do_app_chua_bam.bat.
+Kết quả là dòng "Chưa có bám" trong bảng đo ứng dụng trên máy đích ở mục 5.4 của báo cáo. Ứng dụng của đồ án là app_bytetrack.py.
+Mỗi lần chạy ghi một dòng vào ket_qua_chay_app_chua_bam.csv. Chạy: python app_do_chua_bam.py
 """
 from ultralytics import YOLO
 import sys

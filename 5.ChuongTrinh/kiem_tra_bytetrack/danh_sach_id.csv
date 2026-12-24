@@ -52,7 +52,7 @@
 51,295,W.224,W.224,W.224,W.224,61.4,61.6,8,0.44,sai_lop,,"W.201b, lúc báo là W.224"
 52,299,W.207,W.207,W.207,W.207,64.4,68.0,90,0.92,dung,,
 53,302,W.207,W.207,,W.207,65.5,65.6,3,0.34,trung,52,
-54,303,W.207,W.207,W.207,W.207,66.3,66.5,7,0.33,trung,52,khung thứ hai lệch xuống dưới trên cùng tấm W.207 với #52 (ảnh ChupManHinh\app_bytetrack_hai_khung_mot_bien.jpg); ảnh cắt rõ nhất lệch ra ngoài biển
+54,303,W.207,W.207,W.207,W.207,66.3,66.5,7,0.33,trung,52,khung thứ hai lệch xuống dưới trên cùng tấm W.207 với #52; ảnh cắt rõ nhất lệch ra ngoài biển
 55,315,W.207,W.207,W.207,W.207,70.2,71.5,32,0.59,sai_lop,,"P.127 (biển 50), lúc báo là W.207"
 56,318,W.224,W.224,W.224,P.127,70.4,70.9,13,0.48,sai_lop,,"P.131a, tấm dưới biển 50 của #55, lúc báo là W.224"
 57,330,P.131a,P.131a,P.131a,P.131a,72.9,74.0,28,0.88,trung,56,
@@ -99,7 +99,7 @@
 98,540,W.207,,,W.207,150.3,150.3,2,0.6,khong_phai,,đầu cọc tiêu màu trắng
 99,544,W.224,,,W.224,150.4,150.4,1,0.56,khong_phai,,đầu cọc tiêu màu trắng
 100,555,W.201a,W.201a,W.201a,W.201a,151.4,151.7,9,0.67,khong_phai,,"cùng tấm với #97, dốc xuống nguy hiểm, ngoài 20 lớp"
-101,562,W.207,W.207,W.207,W.207,153.5,153.7,5,0.33,khong_phai,,"biển cấm có hình ô tô và mũi tên quay đầu (nghi P.124b), ngoài 20 lớp"
+101,562,W.207,W.207,W.207,W.207,153.5,153.7,5,0.33,khong_phai,,"biển cấm có hình ô tô và mũi tên quay đầu, ngoài 20 lớp"
 102,564,W.207,W.207,W.207,W.207,153.8,154.2,11,0.54,khong_phai,,"biển xanh người đi bộ, ngoài 20 lớp"
 103,566,W.207,W.207,,W.207,153.8,153.9,3,0.38,khong_phai,,"biển xanh người đi bộ, ngoài 20 lớp"
 104,576,W.207,,,W.207,155.0,155.0,1,0.36,khong_phai,,"cùng tấm với #101, ngoài 20 lớp"

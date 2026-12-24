@@ -9,7 +9,7 @@ from pathlib import Path
 
 from ultralytics import YOLO
 
-DATA = Path(r"E:\DoAnTotNghiepYOLO26\2.DuLieuHuanLuyen\dataset_20_v3")  # đường dẫn tới dataset_20_v3, sửa cho đúng máy đang chạy
+DATA = Path(r"E:\DoAnTotNghiepYOLO26\2.DuLieuHuanLuyen\dataset_20_v3")  # đường dẫn tới dataset_20_v3
 MO_HINH, TEN = sys.argv[1], sys.argv[2]
 CO = int(sys.argv[3]) if len(sys.argv) > 3 else 640
 OUT = Path(__file__).resolve().parent / "ket_qua"
@@ -71,7 +71,7 @@ for k in range(0, len(anh), 16):
                                  kich_thuoc=round(max(pb[2] - pb[0], pb[3] - pb[1]), 1)))
     print(f"{min(k + 16, len(anh))}/{len(anh)}")
 
-# 3. ghi ra CSV (mở bằng Excel được)
+# 3. ghi ra CSV
 for ten_file, ds in ((f"{TEN}_doi_tuong.csv", doi_tuong), (f"{TEN}_du_doan_thua.csv", thua)):
     with open(OUT / ten_file, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=list(ds[0]))

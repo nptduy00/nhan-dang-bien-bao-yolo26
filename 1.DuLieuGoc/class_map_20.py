@@ -1,5 +1,5 @@
 # Bảng 20 lớp biển báo (QCVN 41:2024/BGTVT) và bảng đổi nhãn của 2 nguồn dữ liệu.
-# Các script khác import từ file này, muốn đổi lớp thì chỉ sửa ở đây.
+# Các script lọc và gộp dữ liệu dùng chung bảng này.
 
 # (ID, mã biển, tên biển)
 CLASSES = [

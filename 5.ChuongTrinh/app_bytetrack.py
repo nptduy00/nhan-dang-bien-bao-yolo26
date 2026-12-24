@@ -3,10 +3,9 @@
 ByteTrack gán cho mỗi biển một ID. Mỗi ID chỉ ghi nhật ký và cảnh báo một lần, khi ID đó đã
 xuất hiện đủ SO_KHUNG_XAC_NHAN khung; lớp báo ra là lớp gặp nhiều nhất trong các khung đó.
 Mỗi lần chạy (hết video hoặc bấm Tắt Hệ Thống) ghi một dòng vào ket_qua_chay_app_bytetrack.csv.
-Chạy: python app_bytetrack.py      bản n, bản chạy chính thức (chay_app_bytetrack_final.bat)
-      python app_bytetrack.py s    bản s, chỉ để đo trên máy đối chứng (chay_do_app_bytetrack_s.bat)
-      python app_bytetrack.py m    YOLO26m đợt 1, chỉ để đo trên máy đối chứng (chay_do_app_bytetrack_m.bat),
-                                   chạy lần đo 6 trước để có file OpenVINO
+Chạy: python app_bytetrack.py      bản n, dùng cho ứng dụng (chay_app_bytetrack_final.bat)
+      python app_bytetrack.py s    bản s, đo trên máy đối chứng (chay_do_app_bytetrack_s.bat)
+      python app_bytetrack.py m    YOLO26m đợt 1, đo trên máy đối chứng (chay_do_app_bytetrack_m.bat)
       python app_bytetrack.py n cpu   bản n chạy trên CPU, cho máy không có GPU Intel
 """
 import csv

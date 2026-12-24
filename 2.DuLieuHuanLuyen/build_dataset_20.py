@@ -1,7 +1,6 @@
 # Gộp 2 nguồn đã lọc, bỏ ảnh trùng, gom ảnh thành cụm rồi chia cụm vào train/val/test (70/15/15).
 # Chạy trong thư mục 2.DuLieuHuanLuyen (sau filter_dataset_20.py):  python build_dataset_20.py
 # Cách chia ban đầu (chưa sửa nhãn, chỉ cân theo lớp): đặt TEN = "dataset_20_v2", SUA_NHAN = None, THEO_NGUON = False.
-# Nếu bị ngắt giữa lúc chép ảnh, xóa thư mục kết quả rồi chạy lại.
 import csv, re, shutil, sys
 from collections import Counter, defaultdict
 from pathlib import Path

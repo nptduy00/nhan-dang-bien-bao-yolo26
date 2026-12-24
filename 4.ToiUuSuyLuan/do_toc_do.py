@@ -1,10 +1,10 @@
 # Đo tốc độ các mô hình YOLO (OpenVINO, ONNX Runtime) và chấm mAP trên tập kiểm thử.
 # Lần 1–4 và 7 đo trên laptop i5-7300U (máy đích), lần 5 và 6 trên máy đối chứng Ryzen 5 5500 + Intel Arc A380.
-# Lần 6 đo YOLO26m (cỡ m chỉ huấn luyện ở đợt 1), để xem máy đối chứng chạy được cỡ lớn hơn đến đâu.
+# Lần 6 đo YOLO26m (cỡ m chỉ huấn luyện ở đợt 1), để đo cỡ lớn hơn trên máy đối chứng.
 # Lần 7 so YOLOv8, YOLO11 và YOLO26 cùng cỡ, cùng dữ liệu đợt 2. Thời gian đã tính cả bước lọc trùng NMS
 # (cột hau_xu_ly_ms).
-# Cài một lần: pip install ultralytics==8.4.196 openvino onnxruntime psutil nncf
-# Chạy: nhấp đúp file .bat trong thư mục của lần đo, hoặc mở cmd ở thư mục này rồi gõ  python do_toc_do.py 5
+# Thư viện: pip install ultralytics==8.4.196 openvino onnxruntime psutil nncf
+# Chạy: python do_toc_do.py <số lần đo>, hoặc file .bat trong thư mục của lần đo
 # Kết quả: file CSV trong thư mục của lần đo. Mô hình đã xuất nằm trong mo_hinh\ (các lần đo dùng chung).
 import csv
 import statistics
@@ -21,11 +21,11 @@ import psutil
 from ultralytics import YOLO
 
 GOC = Path(__file__).resolve().parent
-# Tìm dataset_20_v3 trong thư mục DoAnTotNghiepYOLO26 trên các ổ từ D: đến Z:; để chỗ khác thì sửa DATA
+# Tìm dataset_20_v3 trong thư mục DoAnTotNghiepYOLO26 trên các ổ từ D: đến Z:
 DATA = next((Path(f"{o}:/DoAnTotNghiepYOLO26/2.DuLieuHuanLuyen/dataset_20_v3") for o in string.ascii_uppercase[3:]
              if Path(f"{o}:/DoAnTotNghiepYOLO26/2.DuLieuHuanLuyen/dataset_20_v3/data.yaml").exists()), None)
 if DATA is None:
-    sys.exit("Không thấy ổ rời: cắm ổ có thư mục DoAnTotNghiepYOLO26\\2.DuLieuHuanLuyen\\dataset_20_v3 rồi chạy lại.")
+    sys.exit("Không tìm thấy thư mục DoAnTotNghiepYOLO26\\2.DuLieuHuanLuyen\\dataset_20_v3 trên các ổ từ D: đến Z:.")
 print("Dữ liệu kiểm thử:", DATA)
 
 # Mỗi lần đo một mục. kieu: fp16, int8 (OpenVINO) hoặc onnx (ONNX Runtime, FP32, chỉ chạy CPU).

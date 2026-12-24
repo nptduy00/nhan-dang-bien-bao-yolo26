@@ -1,13 +1,13 @@
 # Gom kết quả phân tích lỗi của yolo26s (đợt 1) thành bảng mỗi lớp một dòng: bang_lop_yeu.csv.
 # Chạy trong thư mục yolo26s/phan_tich_loi:  python tong_hop.py
-# Đầu vào: yolo26s_best_doi_tuong.csv, yolo26s_best_du_doan_thua.csv (do phan_tich_lop_yeu.py tạo ra trong 3.KetQuaHuanLuyen/ket_qua; chép vào thư mục này trước khi chạy)
+# Đầu vào: yolo26s_best_doi_tuong.csv, yolo26s_best_du_doan_thua.csv (kết quả của phan_tich_lop_yeu.py)
 import csv
 from collections import Counter, defaultdict
 from pathlib import Path
 
 import numpy as np
 
-DS = Path(r"E:\DoAnTotNghiepYOLO26\2.DuLieuHuanLuyen\dataset_20_v3")  # đường dẫn tới dataset_20_v3, sửa cho đúng máy đang chạy
+DS = Path(r"E:\DoAnTotNghiepYOLO26\2.DuLieuHuanLuyen\dataset_20_v3")  # đường dẫn tới dataset_20_v3
 
 # số biển mỗi lớp trong tập train của dataset_20_v3 (lấy từ stats.md)
 TRAIN = {"P.102": 503, "P.103a": 47, "P.106a": 94, "P.123a": 175, "P.123b": 187, "P.124a": 92, "P.127": 1473,

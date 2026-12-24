@@ -1,6 +1,6 @@
 # Đợt 2: lấy ảnh từ bộ Traffic Sign at HCMC (Roboflow, CC BY 4.0) để thêm vào TẬP TRAIN của dataset_20_v3.
 # Val và test của v3 giữ nguyên nên điểm đợt 2 so thẳng được với đợt 1.
-# Chạy trong thư mục 2.DuLieuHuanLuyen:  python build_bo_sung_hcmc.py   (khoảng 10-20 phút)
+# Chạy trong thư mục 2.DuLieuHuanLuyen:  python build_bo_sung_hcmc.py
 # Kết quả: bo_sung_hcmc/train/images, labels, bao_cao_bo_sung.csv (giữ hay bỏ từng ảnh, lý do),
 #          thong_ke_bo_sung.md và bo_sung_hcmc.zip để tải lên Kaggle
 import csv, io, re, statistics, zipfile

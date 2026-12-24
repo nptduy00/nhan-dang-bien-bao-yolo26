@@ -218,5 +218,5 @@ vnts_2880,them,P.127,,0.474323,0.749537,0.016563,0.027778,R415,vòng tốc độ
 vnts_1234,doi_lop,P.130,R.415,0.065625,0.062963,0.045833,0.074074,S001,nhãn R.415 đặt trên biển tròn P.130
 rf_IMG_4222-MOV_out0006,doi_lop,W.207,W.205a,0.225,0.415625,0.142969,0.225781,S016,"ký hiệu là đường chính có nhánh phụ (W.207), không phải ngã tư đồng cấp"
 rf_IMG_4147-MOV_out0022,xoa,,W.207,0.585156,0.353125,0.13125,0.208594,S025,"biển đường bị hẹp, ngoài 20 lớp, nhãn W.207 sai"
-vnts_0170,doi_lop,W.224,W.207,0.448958,0.47037,0.033333,0.055556,,phát hiện khi soi lớp W.207: ký hiệu người đi bộ
-vnts_0158,doi_lop,W.224,W.207,0.334896,0.52037,0.017708,0.033333,,phát hiện khi soi lớp W.207: ký hiệu người đi bộ
+vnts_0170,doi_lop,W.224,W.207,0.448958,0.47037,0.033333,0.055556,,ký hiệu là người đi bộ (W.224), không phải W.207
+vnts_0158,doi_lop,W.224,W.207,0.334896,0.52037,0.017708,0.033333,,ký hiệu là người đi bộ (W.224), không phải W.207
