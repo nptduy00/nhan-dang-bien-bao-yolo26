@@ -1,0 +1,13 @@
+﻿mo_hinh,co_anh,kieu,thiet_bi,chay_tren,ten_phan_cung,tien_xu_ly_ms,suy_luan_ms,hau_xu_ly_ms,tong_ms,tong_p95_ms,fps,tai_cpu_pct,map50,map50_95
+yolov8n_bosung,512,fp16,intel:cpu,CPU,Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz,2.34,54.15,1.01,57.84,64.79,17.3,51.0,71.2,51.8
+yolov8n_bosung,512,fp16,intel:gpu,GPU.0,Intel(R) HD Graphics 620 (iGPU),3.6,23.4,1.4,28.98,31.54,34.5,30.7,71.2,51.7
+yolo11n_bosung,512,fp16,intel:cpu,CPU,Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz,2.61,54.38,1.03,58.47,95.71,17.1,60.7,73.9,53.7
+yolo11n_bosung,512,fp16,intel:gpu,GPU.0,Intel(R) HD Graphics 620 (iGPU),3.72,23.13,1.38,28.86,32.73,34.7,34.9,73.8,53.6
+yolo26n_bosung,512,fp16,intel:cpu,CPU,Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz,2.54,40.12,0.96,44.07,49.31,22.7,49.0,73.9,54.2
+yolo26n_bosung,512,fp16,intel:gpu,GPU.0,Intel(R) HD Graphics 620 (iGPU),3.82,22.06,1.35,27.85,31.82,35.9,31.0,74.0,54.2
+yolov8s_bosung,512,fp16,intel:cpu,CPU,Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz,2.57,167.83,0.98,171.9,238.2,5.8,52.9,78.8,57.4
+yolov8s_bosung,512,fp16,intel:gpu,GPU.0,Intel(R) HD Graphics 620 (iGPU),3.81,56.53,1.37,62.37,66.65,16.0,30.9,78.8,57.3
+yolo11s_bosung,512,fp16,intel:cpu,CPU,Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz,2.63,136.16,0.98,140.27,156.25,7.1,51.5,80.3,58.7
+yolo11s_bosung,512,fp16,intel:gpu,GPU.0,Intel(R) HD Graphics 620 (iGPU),4.06,52.43,1.45,58.64,68.16,17.1,40.9,80.2,58.6
+yolo26s_bosung,512,fp16,intel:cpu,CPU,Intel(R) Core(TM) i5-7300U CPU @ 2.60GHz,2.61,134.69,1.0,138.83,181.73,7.2,53.1,79.8,59.8
+yolo26s_bosung,512,fp16,intel:gpu,GPU.0,Intel(R) HD Graphics 620 (iGPU),3.94,51.99,1.38,58.01,65.26,17.2,35.3,79.8,59.8

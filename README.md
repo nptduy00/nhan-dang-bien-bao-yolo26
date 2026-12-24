@@ -24,7 +24,7 @@ pip install -r requirements.txt
 
 Vào thư mục `5.ChuongTrinh`, nhấp đúp `chay_app_bytetrack_final.bat` (hoặc gõ `python app_bytetrack.py`). Bấm “Chọn Video MP4” để mở video hoặc “Bật Webcam”, bấm “Tắt Hệ Thống” để dừng.
 
-Mô hình mặc định chạy trên GPU tích hợp của Intel. Máy không có GPU Intel thì mở `app_bytetrack.py`, sửa `device="intel:gpu"` thành `device="intel:cpu"`, ứng dụng vẫn chạy nhưng chậm hơn.
+Mô hình mặc định chạy trên GPU tích hợp của Intel. Máy không có GPU Intel thì gõ `python app_bytetrack.py n cpu`, ứng dụng vẫn chạy nhưng chậm hơn.
 
 ## Dữ liệu và huấn luyện
 

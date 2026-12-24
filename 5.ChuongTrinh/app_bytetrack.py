@@ -7,12 +7,12 @@ Chạy: python app_bytetrack.py      bản n, bản chạy chính thức (chay_a
       python app_bytetrack.py s    bản s, chỉ để đo trên máy đối chứng (chay_do_app_bytetrack_s.bat)
       python app_bytetrack.py m    YOLO26m đợt 1, chỉ để đo trên máy đối chứng (chay_do_app_bytetrack_m.bat),
                                    chạy lần đo 6 trước để có file OpenVINO
+      python app_bytetrack.py n cpu   bản n chạy trên CPU, chỉ để đo (chay_do_app_bytetrack_cpu.bat)
 """
 import csv
 import sys
-import threading
 import time
-import winsound
+import wave
 from collections import Counter
 from pathlib import Path
 
@@ -21,20 +21,23 @@ import numpy as np
 import openvino
 import psutil
 import ultralytics
-from PyQt5.QtCore import Qt, QThread, pyqtSignal
+from PyQt5.QtCore import Qt, QThread, QUrl, pyqtSignal
 from PyQt5.QtGui import QImage, QPixmap
+from PyQt5.QtMultimedia import QSoundEffect
 from PyQt5.QtWidgets import (QApplication, QFileDialog, QHBoxLayout, QLabel, QMainWindow,
                              QPushButton, QTextEdit, QVBoxLayout, QWidget)
 from ultralytics import YOLO
 
 THU_MUC = Path(__file__).resolve().parent
 BAN = sys.argv[1] if len(sys.argv) > 1 else "n"  # bản mô hình: n, s hoặc m
+THIET_BI = "intel:cpu" if "cpu" in sys.argv[2:] else "intel:gpu"  # ứng dụng chính thức chạy iGPU
 # n, s là đợt 2 (_bosung), nằm trong gói mô hình của ứng dụng. m chỉ có bản đợt 1, không thuộc ứng dụng,
 # nên lấy file OpenVINO do lần đo 6 xuất ra trong 4.ToiUuSuyLuan\mo_hinh.
 TEN_MO_HINH = "yolo26m" if BAN == "m" else f"yolo26{BAN}_bosung"
 GOI_MO_HINH = THU_MUC.parent / "4.ToiUuSuyLuan" / "mo_hinh" if BAN == "m" else THU_MUC / "ai_model_package_512"
 MO_HINH = GOI_MO_HINH / f"{TEN_MO_HINH}_512_fp16_openvino_model"
 CO_ANH = 512
+FILE_BIP = THU_MUC / "bip.wav"  # tiếng bíp 1000 Hz, dài 200 ms
 FILE_KET_QUA = THU_MUC / "ket_qua_chay_app_bytetrack.csv"
 BO_QUA = 20  # bỏ 20 khung đầu lúc mô hình khởi động, như app_do_chua_bam.py và do_toc_do.py
 SO_KHUNG_XAC_NHAN = 5  # ID phải xuất hiện đủ 5 khung mới cảnh báo
@@ -53,9 +56,20 @@ TEN_BIEN = {
 }
 
 
+def tao_tieng_bip():
+    # Ghi bip.wav: sóng sin 1000 Hz, dài 200 ms, 44.100 mẫu mỗi giây
+    song = 0.6 * np.sin(2 * np.pi * 1000 * np.arange(8820) / 44100)
+    with wave.open(str(FILE_BIP), "wb") as f:
+        f.setnchannels(1)
+        f.setsampwidth(2)
+        f.setframerate(44100)
+        f.writeframes((song * 32767).astype("<i2").tobytes())
+
+
 class LuongVideo(QThread):
     khung_moi = pyqtSignal(np.ndarray)
     nhat_ky = pyqtSignal(str)
+    canh_bao = pyqtSignal()  # có biển nhóm W, luồng giao diện phát tiếng bíp
 
     def __init__(self, nguon):
         super().__init__()
@@ -80,7 +94,7 @@ class LuongVideo(QThread):
                 break
 
             t0 = time.perf_counter()
-            kq = self.model.track(khung, imgsz=CO_ANH, device="intel:gpu",
+            kq = self.model.track(khung, imgsz=CO_ANH, device=THIET_BI,
                                   tracker="bytetrack.yaml", persist=True, verbose=False)[0]
             ai_ms = (time.perf_counter() - t0) * 1000
 
@@ -104,7 +118,7 @@ class LuongVideo(QThread):
                     ten = dem.most_common(1)[0][0]
                     if ten.startswith("W"):
                         self.nhat_ky.emit(f"NGUY HIỂM: {TEN_BIEN[ten]} ({ten}, ID {id_bien})")
-                        threading.Thread(target=winsound.Beep, args=(1000, 200), daemon=True).start()
+                        self.canh_bao.emit()
                     else:
                         self.nhat_ky.emit(f"Phát hiện: {TEN_BIEN[ten]} ({ten}, ID {id_bien})")
 
@@ -128,7 +142,7 @@ class LuongVideo(QThread):
             return
         lan = len(FILE_KET_QUA.read_text(encoding="utf-8-sig").splitlines()) if FILE_KET_QUA.exists() else 1
         dong = {
-            "lan": lan, "mo_hinh": TEN_MO_HINH, "co_anh": CO_ANH, "thiet_bi": "intel:gpu",
+            "lan": lan, "mo_hinh": TEN_MO_HINH, "co_anh": CO_ANH, "thiet_bi": THIET_BI,
             "nguon": "webcam" if self.nguon == 0 else Path(self.nguon).name, "ket_thuc": ket_thuc,
             "so_khung_do": n, "ai_ms_tb": round(sum(ds_ai_ms) / n, 2),
             "ai_ms_p95": round(float(np.percentile(ds_ai_ms, 95)), 2),
@@ -136,7 +150,8 @@ class LuongVideo(QThread):
             "so_id": so_id, "tai_cpu_pct": psutil.cpu_percent(None),
             "ram_ung_dung_mb": round(psutil.Process().memory_info().rss / 2**20),
             "ram_may_pct": psutil.virtual_memory().percent,
-            "ten_gpu": openvino.Core().get_property("GPU", "FULL_DEVICE_NAME"), "python": sys.version.split()[0],
+            "ten_gpu": openvino.Core().get_property("GPU", "FULL_DEVICE_NAME") if THIET_BI == "intel:gpu" else "",
+            "python": sys.version.split()[0],
             "ultralytics": ultralytics.__version__, "openvino": openvino.__version__,
         }
         try:
@@ -162,6 +177,10 @@ class App(QMainWindow):
         self.setWindowTitle("Ứng dụng Giám sát & Nhận dạng Biển báo Giao thông - UIT")
         self.resize(1000, 700)
         self.luong = None
+        # QSoundEffect của Qt chạy được trên Windows, Linux và macOS, phát không chặn chương trình
+        tao_tieng_bip()
+        self.tieng_bip = QSoundEffect(self)
+        self.tieng_bip.setSource(QUrl.fromLocalFile(str(FILE_BIP)))
 
         self.man_hinh = QLabel("Chưa bật Camera/Video")
         self.man_hinh.setAlignment(Qt.AlignCenter)
@@ -197,6 +216,7 @@ class App(QMainWindow):
         self.luong = LuongVideo(nguon)
         self.luong.khung_moi.connect(self.hien_khung)
         self.luong.nhat_ky.connect(self.o_nhat_ky.append)
+        self.luong.canh_bao.connect(self.tieng_bip.play)
         self.luong.start()
 
     def dung(self):

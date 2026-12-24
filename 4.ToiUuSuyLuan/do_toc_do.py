@@ -1,6 +1,8 @@
-# Đo tốc độ YOLO26 (OpenVINO, ONNX Runtime) và chấm mAP trên tập kiểm thử.
-# Lần 1–4 đo trên laptop i5-7300U (máy đích), lần 5 và 6 trên máy đối chứng Ryzen 5 5500 + Intel Arc A380.
+# Đo tốc độ các mô hình YOLO (OpenVINO, ONNX Runtime) và chấm mAP trên tập kiểm thử.
+# Lần 1–4 và 7 đo trên laptop i5-7300U (máy đích), lần 5 và 6 trên máy đối chứng Ryzen 5 5500 + Intel Arc A380.
 # Lần 6 đo YOLO26m (cỡ m chỉ huấn luyện ở đợt 1), để xem máy đối chứng chạy được cỡ lớn hơn đến đâu.
+# Lần 7 so YOLOv8, YOLO11 và YOLO26 cùng cỡ, cùng dữ liệu đợt 2. Thời gian đã tính cả bước lọc trùng NMS
+# (cột hau_xu_ly_ms).
 # Cài một lần: pip install ultralytics==8.4.196 openvino onnxruntime psutil nncf
 # Chạy: nhấp đúp file .bat trong thư mục của lần đo, hoặc mở cmd ở thư mục này rồi gõ  python do_toc_do.py 5
 # Kết quả: file CSV trong thư mục của lần đo. Mô hình đã xuất nằm trong mo_hinh\ (các lần đo dùng chung).
@@ -40,6 +42,9 @@ LAN_DO = {
             thiet_bi=["intel:cpu", "intel:gpu"], thu_muc="5.do_may_doi_chung", file="ket_qua_toc_do_may_doi_chung.csv"),
     6: dict(mo_hinh=["yolo26m"], co_anh=[640, 512], kieu=["onnx", "fp16"],
             thiet_bi=["intel:cpu", "intel:gpu"], thu_muc="5.do_may_doi_chung", file="ket_qua_toc_do_may_doi_chung_m.csv"),
+    7: dict(mo_hinh=["yolov8n_bosung", "yolo11n_bosung", "yolo26n_bosung", "yolov8s_bosung", "yolo11s_bosung", "yolo26s_bosung"],
+            co_anh=[512], kieu=["fp16"], thiet_bi=["intel:cpu", "intel:gpu"],
+            thu_muc="6.do_so_voi_yolov8_yolo11", file="ket_qua_toc_do_so_voi_yolov8_yolo11.csv"),
 }
 lan = LAN_DO[int(sys.argv[1])]
 
