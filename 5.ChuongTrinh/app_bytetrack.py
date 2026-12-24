@@ -7,7 +7,7 @@ Chạy: python app_bytetrack.py      bản n, bản chạy chính thức (chay_a
       python app_bytetrack.py s    bản s, chỉ để đo trên máy đối chứng (chay_do_app_bytetrack_s.bat)
       python app_bytetrack.py m    YOLO26m đợt 1, chỉ để đo trên máy đối chứng (chay_do_app_bytetrack_m.bat),
                                    chạy lần đo 6 trước để có file OpenVINO
-      python app_bytetrack.py n cpu   bản n chạy trên CPU, chỉ để đo (chay_do_app_bytetrack_cpu.bat)
+      python app_bytetrack.py n cpu   bản n chạy trên CPU, cho máy không có GPU Intel
 """
 import csv
 import sys

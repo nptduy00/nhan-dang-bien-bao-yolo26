@@ -1,4 +1,0 @@
-﻿mo_hinh,tham_so,GFLOPs,noi_huan_luyen,thoi_gian_150_epoch_gio,giay_moi_epoch,epoch_tot_nhat,val_mAP50_tot_nhat,val_mAP50_epoch_150,test_P,test_R,test_mAP50,test_mAP50_95
-YOLO26n,"2,39 triệu","5,4","Colab, 1×T4","3,3",80,9,"70,1","63,0","67,3","63,9","70,3","50,2"
-YOLO26s,"9,47 triệu","20,8","Colab, 1×T4","3,6",86,24,"77,8","70,7","78,0","71,3","76,7","57,2"
-YOLO26m,"20,36 triệu","68,2","Kaggle, 2×T4","2,7",65,21,"83,3","78,5","80,6","77,4","83,5","62,6"
